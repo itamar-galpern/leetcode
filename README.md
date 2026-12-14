@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/itamar-galpern/leetcode/tree/master/0057-insert-interval) |
 | [0090-subsets-ii](https://github.com/itamar-galpern/leetcode/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/itamar-galpern/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0130-surrounded-regions](https://github.com/itamar-galpern/leetcode/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/itamar-galpern/leetcode/tree/master/0135-candy) |
 | [0209-minimum-size-subarray-sum](https://github.com/itamar-galpern/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0253-meeting-rooms-ii](https://github.com/itamar-galpern/leetcode/tree/master/0253-meeting-rooms-ii) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/itamar-galpern/leetcode/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/itamar-galpern/leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0547-number-of-provinces](https://github.com/itamar-galpern/leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/itamar-galpern/leetcode/tree/master/0733-flood-fill) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/itamar-galpern/leetcode/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/itamar-galpern/leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0547-number-of-provinces](https://github.com/itamar-galpern/leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/itamar-galpern/leetcode/tree/master/0733-flood-fill) |
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/itamar-galpern/leetcode/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/itamar-galpern/leetcode/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
@@ -181,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/itamar-galpern/leetcode/tree/master/0130-surrounded-regions) |
 | [0733-flood-fill](https://github.com/itamar-galpern/leetcode/tree/master/0733-flood-fill) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/itamar-galpern/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Bucket Sort
