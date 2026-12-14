@@ -35,11 +35,8 @@ class Solution:
             for j in range(m):
                 if board[i][j] == "O":
                     board[i][j] = "X"
-
-        for i in range(n):
-            for j in range(m):
                 if board[i][j] == "#":
-                    board[i][j] = "O"        
+                    board[i][j] = "O"            
 
 
             
