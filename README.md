@@ -111,10 +111,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/itamar-galpern/leetcode/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/itamar-galpern/leetcode/tree/master/0135-candy) |
 | [0253-meeting-rooms-ii](https://github.com/itamar-galpern/leetcode/tree/master/0253-meeting-rooms-ii) |
+| [0763-partition-labels](https://github.com/itamar-galpern/leetcode/tree/master/0763-partition-labels) |
 ## Two Pointers
 |  |
 | ------- |
 | [0253-meeting-rooms-ii](https://github.com/itamar-galpern/leetcode/tree/master/0253-meeting-rooms-ii) |
+| [0763-partition-labels](https://github.com/itamar-galpern/leetcode/tree/master/0763-partition-labels) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0097-interleaving-string](https://github.com/itamar-galpern/leetcode/tree/master/0097-interleaving-string) |
+| [0763-partition-labels](https://github.com/itamar-galpern/leetcode/tree/master/0763-partition-labels) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/itamar-galpern/leetcode/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 ## Queue
 |  |
@@ -250,4 +253,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/itamar-galpern/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/itamar-galpern/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0763-partition-labels](https://github.com/itamar-galpern/leetcode/tree/master/0763-partition-labels) |
 <!---LeetCode Topics End-->
