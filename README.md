@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/itamar-galpern/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0253-meeting-rooms-ii](https://github.com/itamar-galpern/leetcode/tree/master/0253-meeting-rooms-ii) |
 | [0763-partition-labels](https://github.com/itamar-galpern/leetcode/tree/master/0763-partition-labels) |
 | [0876-middle-of-the-linked-list](https://github.com/itamar-galpern/leetcode/tree/master/0876-middle-of-the-linked-list) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/itamar-galpern/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0023-merge-k-sorted-lists](https://github.com/itamar-galpern/leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0707-design-linked-list](https://github.com/itamar-galpern/leetcode/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/itamar-galpern/leetcode/tree/master/0876-middle-of-the-linked-list) |
