@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/itamar-galpern/leetcode/tree/master/0023-merge-k-sorted-lists) |
+| [0707-design-linked-list](https://github.com/itamar-galpern/leetcode/tree/master/0707-design-linked-list) |
 ## Merge Sort
 |  |
 | ------- |
@@ -264,4 +265,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/itamar-galpern/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0621-task-scheduler](https://github.com/itamar-galpern/leetcode/tree/master/0621-task-scheduler) |
 | [0763-partition-labels](https://github.com/itamar-galpern/leetcode/tree/master/0763-partition-labels) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/itamar-galpern/leetcode/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
